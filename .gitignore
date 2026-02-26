@@ -1,0 +1,17 @@
+# Secrets and env – never commit
+service-account*.json
+*-credentials.json
+*.appspot.com*.json
+.env
+.env.local
+.env.*.local
+
+# Binaries
+*.exe
+resource.exe
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
